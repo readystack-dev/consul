@@ -1,0 +1,9 @@
+{
+  "schema": "kitforge.source_tree_hash.v1",
+  "slug": "consul",
+  "repo": "https://github.com/hashicorp/consul",
+  "ref": "v1.16.4",
+  "commit": "2b5841d3f6243fc9b24a5f223daeef69761e0317",
+  "tree_listing_sha256": "fed15f67fb0cd2b93301c46ea33c61b4dbab2c7c070eff1fab00b3b4f1f79ec3",
+  "file_count": 10293
+}

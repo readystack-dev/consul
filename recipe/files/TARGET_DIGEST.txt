@@ -1,0 +1,6 @@
+image_manifest_digest=sha256:c7cf1626b44edd55f255f14e791c55127319c5c1cb22194bfe961003eb440f28
+config_digest=sha256:48d7d8a0ae3925cac444d56e070f2a665c8902fc2823ba6b9abe4e6d8e5435d5
+tag=readystack/consul:v1.16.4-CE-ubuntu24.04-r9
+probe_port=8500
+probe_path=/v1/status/leader
+probe_timeout=180

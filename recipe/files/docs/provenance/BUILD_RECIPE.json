@@ -1,0 +1,58 @@
+{
+  "schema": "kitforge.build_recipe.v1",
+  "slug": "consul",
+  "image": "readystack/consul:v1.16.4-CE-ubuntu24.04-r9",
+  "build_method": "source-rebuild-go",
+  "source": {
+    "repo": "https://github.com/hashicorp/consul",
+    "ref": "v1.16.4",
+    "builder_image": "golang:1.26.11-bookworm",
+    "go_module_root": "github.com/hashicorp/consul",
+    "go_version_required": "1.20",
+    "multi_module": false,
+    "git_sha": "2b5841d3f624",
+    "_version_note": "Version is EMBEDDED (version/VERSION file via go:embed = 1.16.4); ONLY version.GitCommit is injected via -ldflags. main package is the repo ROOT (main.go). The web UI IS in the binary: agent/uiserver embeds the dist/ directory committed in upstream's v1.16.4 tree (//go:embed dist, no build tag), served at /ui/ (on by default with -dev). That committed UI build's own metadata says CONSUL_VERSION 1.18.0-dev, which is the string syft/Docker Scout read as the binary's version (\"consul 1.18.0\"): the binary is v1.16.4. Corrected 2026-10-22 (measured on the built binary: GET /ui/ = 200 text/html); the r1 handbooks said the UI was not bundled. Modern Go 1.26 toolchain to clear the stale-toolchain CVE stream that the 2023 official binary carries.",
+    "build_env": {
+      "GOFLAGS": "-mod=mod",
+      "GOTOOLCHAIN": "local"
+    },
+    "source_date_epoch": 1795161022,
+    "source_date_epoch_provenance": "the time release v1.16.4-CE-ubuntu24.04-r9 was cut (2026-11-20T07:50:22Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 2b5841d3f624, dated 2023-12-12T19:49:23Z (source.commit_epoch).",
+    "commit": "2b5841d3f6243fc9b24a5f223daeef69761e0317",
+    "source_date_epoch_basis": "release-cut",
+    "commit_epoch": 1702410563
+  },
+  "binaries_from_source": [
+    {
+      "name": "consul",
+      "module": "github.com/hashicorp/consul",
+      "module_dir": ".",
+      "main_pkg": ".",
+      "cgo_enabled": 0,
+      "build_tags": [],
+      "build_flags": [
+        "-trimpath",
+        "-buildvcs=false"
+      ],
+      "ldflags": "-s -w -X github.com/hashicorp/consul/version.GitCommit=2b5841d3f624",
+      "out_path": "/usr/bin/consul",
+      "verify_subcmd": "version"
+    }
+  ],
+  "runtime_packages": [
+    "base-files",
+    "base-passwd",
+    "ca-certificates",
+    "coreutils",
+    "dash",
+    "libc6",
+    "libssl3t64",
+    "openssl",
+    "tzdata"
+  ],
+  "runtime_base": {
+    "kind": "chisel",
+    "shell": true,
+    "packages": "vendored/chisel/packages.tsv"
+  }
+}

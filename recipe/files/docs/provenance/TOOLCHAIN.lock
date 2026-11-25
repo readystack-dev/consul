@@ -1,0 +1,270 @@
+{
+  "apt_refresh": [
+    {
+      "min_version": "3.0.13-0ubuntu3.16",
+      "package": "libssl3t64",
+      "reason": "CVE-2026-63072, CVE-2026-63076, CVE-2026-84782: libssl3t64 3.0.13-0ubuntu3.11 -> 3.0.13-0ubuntu3.16"
+    },
+    {
+      "min_version": "3.0.13-0ubuntu3.16",
+      "package": "openssl",
+      "reason": "CVE-2026-63072, CVE-2026-63076, CVE-2026-84782: openssl 3.0.13-0ubuntu3.11 -> 3.0.13-0ubuntu3.16"
+    },
+    {
+      "min_version": "2.39-0ubuntu8.9",
+      "package": "libc-bin",
+      "reason": "CVE-2026-19499, CVE-2026-19542, CVE-2026-4046, CVE-2026-4437 \u2026: libc-bin 2.39-0ubuntu8.7 -> 2.39-0ubuntu8.9"
+    },
+    {
+      "min_version": "2.39-0ubuntu8.9",
+      "package": "libc6",
+      "reason": "CVE-2026-19499, CVE-2026-19542, CVE-2026-4046, CVE-2026-4437 \u2026: libc6 2.39-0ubuntu8.7 -> 2.39-0ubuntu8.9"
+    },
+    {
+      "min_version": "5.38.2-3.2ubuntu0.6",
+      "package": "perl-base",
+      "reason": "CVE-2025-15649, CVE-2026-12087, CVE-2026-13221, CVE-2026-15534 \u2026: perl-base 5.38.2-3.2ubuntu0.3 -> 5.38.2-3.2ubuntu0.6"
+    },
+    {
+      "min_version": "2.39.3-9ubuntu6.6",
+      "package": "libblkid1",
+      "reason": "CVE-2026-13595, CVE-2026-27456, CVE-2026-53612, CVE-2026-53613 \u2026: libblkid1 2.39.3-9ubuntu6.5 -> 2.39.3-9ubuntu6.6"
+    },
+    {
+      "min_version": "2.39.3-9ubuntu6.6",
+      "package": "libmount1",
+      "reason": "CVE-2026-13595, CVE-2026-27456, CVE-2026-53612, CVE-2026-53613 \u2026: libmount1 2.39.3-9ubuntu6.5 -> 2.39.3-9ubuntu6.6"
+    },
+    {
+      "min_version": "2.39.3-9ubuntu6.6",
+      "package": "libsmartcols1",
+      "reason": "CVE-2026-13595, CVE-2026-27456, CVE-2026-53612, CVE-2026-53613 \u2026: libsmartcols1 2.39.3-9ubuntu6.5 -> 2.39.3-9ubuntu6.6"
+    },
+    {
+      "min_version": "0.10.6-2ubuntu0.5",
+      "package": "libssh-4",
+      "reason": "CVE-2026-59843, CVE-2026-59845, CVE-2026-59846, CVE-2026-59847 \u2026: libssh-4 0.10.6-2ubuntu0.4 -> 0.10.6-2ubuntu0.5"
+    },
+    {
+      "min_version": "2.39.3-9ubuntu6.6",
+      "package": "libuuid1",
+      "reason": "CVE-2026-13595, CVE-2026-27456, CVE-2026-53612, CVE-2026-53613 \u2026: libuuid1 2.39.3-9ubuntu6.5 -> 2.39.3-9ubuntu6.6"
+    },
+    {
+      "min_version": "2.39.3-9ubuntu6.6",
+      "package": "mount",
+      "reason": "CVE-2026-13595, CVE-2026-27456, CVE-2026-53612, CVE-2026-53613 \u2026: mount 2.39.3-9ubuntu6.5 -> 2.39.3-9ubuntu6.6"
+    },
+    {
+      "min_version": "2.39.3-9ubuntu6.6",
+      "package": "util-linux",
+      "reason": "CVE-2026-13595, CVE-2026-27456, CVE-2026-53612, CVE-2026-53613 \u2026: util-linux 2.39.3-9ubuntu6.5 -> 2.39.3-9ubuntu6.6"
+    },
+    {
+      "min_version": "8.5.0-2ubuntu10.15",
+      "package": "curl",
+      "reason": "CVE-2026-11856, CVE-2026-13608, CVE-2026-18924, CVE-2026-80230 \u2026: curl 8.5.0-2ubuntu10.11 -> 8.5.0-2ubuntu10.15"
+    },
+    {
+      "min_version": "8.5.0-2ubuntu10.15",
+      "package": "libcurl4t64",
+      "reason": "CVE-2026-11856, CVE-2026-13608, CVE-2026-18924, CVE-2026-80230 \u2026: libcurl4t64 8.5.0-2ubuntu10.11 -> 8.5.0-2ubuntu10.15"
+    },
+    {
+      "min_version": "1.20.1-6ubuntu2.7",
+      "package": "libgssapi-krb5-2",
+      "reason": "CVE-2026-11850, CVE-2026-40355, CVE-2026-40356: libgssapi-krb5-2 1.20.1-6ubuntu2.6 -> 1.20.1-6ubuntu2.7"
+    },
+    {
+      "min_version": "1.20.1-6ubuntu2.7",
+      "package": "libk5crypto3",
+      "reason": "CVE-2026-11850, CVE-2026-40355, CVE-2026-40356: libk5crypto3 1.20.1-6ubuntu2.6 -> 1.20.1-6ubuntu2.7"
+    },
+    {
+      "min_version": "1.20.1-6ubuntu2.7",
+      "package": "libkrb5-3",
+      "reason": "CVE-2026-11850, CVE-2026-40355, CVE-2026-40356: libkrb5-3 1.20.1-6ubuntu2.6 -> 1.20.1-6ubuntu2.7"
+    },
+    {
+      "min_version": "1.20.1-6ubuntu2.7",
+      "package": "libkrb5support0",
+      "reason": "CVE-2026-11850, CVE-2026-40355, CVE-2026-40356: libkrb5support0 1.20.1-6ubuntu2.6 -> 1.20.1-6ubuntu2.7"
+    },
+    {
+      "min_version": "0.25.3-4ubuntu2.2",
+      "package": "libp11-kit0",
+      "reason": "CVE-2026-13757, CVE-2026-18938: libp11-kit0 0.25.3-4ubuntu2.1 -> 0.25.3-4ubuntu2.2"
+    },
+    {
+      "min_version": "255.4-1ubuntu8.17",
+      "package": "libsystemd0",
+      "reason": "CVE-2026-15059, CVE-2026-16742: libsystemd0 255.4-1ubuntu8.16 -> 255.4-1ubuntu8.17"
+    },
+    {
+      "min_version": "255.4-1ubuntu8.17",
+      "package": "libudev1",
+      "reason": "CVE-2026-15059, CVE-2026-16742: libudev1 255.4-1ubuntu8.16 -> 255.4-1ubuntu8.17"
+    },
+    {
+      "min_version": "1:3.10-1ubuntu0.1",
+      "package": "diffutils",
+      "reason": "CVE-2026-53910: diffutils 1:3.10-1build1 -> 1:3.10-1ubuntu0.1"
+    },
+    {
+      "min_version": "1:2.5.2-1ubuntu0.1",
+      "package": "libattr1",
+      "reason": "CVE-2026-54371: libattr1 1:2.5.2-1build1.1 -> 1:2.5.2-1ubuntu0.1"
+    },
+    {
+      "min_version": "1.5.3-5ubuntu5.6",
+      "package": "libpam-modules",
+      "reason": "CVE-2026-54411: libpam-modules 1.5.3-5ubuntu5.5 -> 1.5.3-5ubuntu5.6"
+    },
+    {
+      "min_version": "1.5.3-5ubuntu5.6",
+      "package": "libpam-modules-bin",
+      "reason": "CVE-2026-54411: libpam-modules-bin 1.5.3-5ubuntu5.5 -> 1.5.3-5ubuntu5.6"
+    },
+    {
+      "min_version": "1.5.3-5ubuntu5.6",
+      "package": "libpam-runtime",
+      "reason": "CVE-2026-54411: libpam-runtime 1.5.3-5ubuntu5.5 -> 1.5.3-5ubuntu5.6"
+    },
+    {
+      "min_version": "1.5.3-5ubuntu5.6",
+      "package": "libpam0g",
+      "reason": "CVE-2026-54411: libpam0g 1.5.3-5ubuntu5.5 -> 1.5.3-5ubuntu5.6"
+    },
+    {
+      "min_version": "1.35+dfsg-3ubuntu0.4",
+      "package": "tar",
+      "reason": "CVE-2026-5704: tar 1.35+dfsg-3ubuntu0.2 -> 1.35+dfsg-3ubuntu0.4"
+    }
+  ],
+  "binaries_from_source": [
+    {
+      "build_flags": [
+        "-trimpath",
+        "-buildvcs=false"
+      ],
+      "build_tags": [],
+      "cgo_enabled": 0,
+      "ldflags": "-s -w -X github.com/hashicorp/consul/version.GitCommit=2b5841d3f624",
+      "main_pkg": ".",
+      "module": "github.com/hashicorp/consul",
+      "module_dir": ".",
+      "name": "consul",
+      "out_path": "/usr/bin/consul",
+      "verify_subcmd": "version"
+    }
+  ],
+  "build_method": "source-rebuild-go",
+  "chain_id": 1163,
+  "dep_bumps": [
+    {
+      "module": "github.com/golang-jwt/jwt/v4",
+      "to": "v4.5.2",
+      "version": "v4.5.2",
+      "why": "CVE-2025-30204 (JWT parsing amplification) RAISED to 4.5.2 by cve-presweep (GHSA-mh63-6h87-95cp)."
+    },
+    {
+      "module": "github.com/sirupsen/logrus",
+      "to": "v1.9.1",
+      "version": "v1.9.1",
+      "why": "CVE-2025-65637 RAISED to 1.9.1 by cve-presweep (GHSA-4f99-4q7p-p3gh)."
+    },
+    {
+      "module": "golang.org/x/oauth2",
+      "to": "v0.27.0",
+      "version": "v0.27.0",
+      "why": "CVE-2025-22868 RAISED to 0.27.0 by cve-presweep (GHSA-6v2p-p543-phr9)."
+    },
+    {
+      "module": "golang.org/x/crypto",
+      "to": "v0.56.0",
+      "why": "GO-2026-6303, GO-2026-6354, GO-2026-6355: golang.org/x/crypto v0.52.0 -> 0.56.0 (was v0.56.0)"
+    },
+    {
+      "module": "golang.org/x/net",
+      "to": "v0.62.0",
+      "why": "GO-2026-6860, GO-2026-6866: golang.org/x/net v0.60.0 -> 0.62.0 (was v0.60.0)"
+    },
+    {
+      "module": "github.com/klauspost/compress",
+      "to": "v1.18.7",
+      "why": "CVE-2026-63209 (GHSA-259r-337f-4rfw, HIGH per GitHub; Scout rates it lower) \u2014 OSV cross-check on zitadel 516 and harbor 519; fleet-wide floor 2026-10-10"
+    },
+    {
+      "module": "google.golang.org/protobuf",
+      "to": "v1.33.0",
+      "why": "CVE-2024-24786 (protojson.Unmarshal infinite loop), fixed in v1.33.0; consul chain 517 OSV cross-check. Compatible with the grpc-go v1.56.3-cve-r1 fork (needs >= 1.30)."
+    },
+    {
+      "module": "golang.org/x/text",
+      "to": "v0.41.0",
+      "why": "GO-2026-5970, GO-2026-6629: golang.org/x/text v0.37.0 -> 0.41.0"
+    },
+    {
+      "module": "github.com/hashicorp/go-retryablehttp",
+      "to": "v0.7.7",
+      "why": "GHSA-v6v8-xj6m-xwqh / CVE-2024-6104 (URL credentials written to logs), fixed in v0.7.7; consul pinned v0.6.7. Compile-proven 2026-10-22 on the fork tree with every other floor and both fork replaces (consul version OK)."
+    }
+  ],
+  "expected_residuals": "Consul's own CVE-2024-10005 and CVE-2024-10006 are FIXED in source (ReadyStackFree/consul v1.16.4-cve-r1) and disclosed as ReadyStack OpenVEX; Docker Scout's default grade still counts CVE-2024-10005 by version (it reads 1.18.0 from the bundled UI build). Consul's medium advisories CVE-2024-10086 (Content-Type reflected XSS), CVE-2025-11374 (KV endpoint DoS), CVE-2025-11375 (event endpoint DoS) and CVE-2026-2808 (Kubernetes auth file read) are not patched in this revision and are disclosed; their upstream fixes are BUSL-only.",
+  "images": [
+    {
+      "digest": "sha256:dc40a13b61304647ed7e5d581d246b86413dfc29d63c6d018310feb93cd98fc0",
+      "ref": "golang:1.26.11-bookworm",
+      "role": "builder"
+    },
+    {
+      "digest": "sha256:dc40a13b61304647ed7e5d581d246b86413dfc29d63c6d018310feb93cd98fc0",
+      "ref": "golang:1.26.11-bookworm",
+      "role": "offline_builder"
+    },
+    {
+      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "ref": "ubuntu:24.04",
+      "role": "base"
+    }
+  ],
+  "mod_replaces": [
+    {
+      "new": "github.com/ReadyStackFree/grpc-go",
+      "old": "google.golang.org/grpc",
+      "version": "v1.56.3-cve-r1",
+      "why": "CVE-2026-33186 (CRIT, GHSA-p77j-4mvh-x3m3). ReadyStack backport fork: upstream fix 72186f1 folded into v1.56.3's malformed-method branch. No API change."
+    },
+    {
+      "new": "github.com/ReadyStackFree/opentelemetry-go/sdk",
+      "old": "go.opentelemetry.io/otel/sdk",
+      "version": "v1.16.0-cve-r1",
+      "why": "CVE-2026-39883 (HIGH, GHSA-hfvc-g4fc-pqhx). ReadyStack backport fork: kenv->/bin/kenv (upstream 35214b6). No API change."
+    }
+  ],
+  "runtime_base": {
+    "kind": "chisel",
+    "shell": true
+  },
+  "schema": "kitforge.toolchain_lock.v1",
+  "slug": "consul",
+  "source": {
+    "build_env": {
+      "GOFLAGS": "-mod=mod",
+      "GOTOOLCHAIN": "local"
+    },
+    "builder_image": "golang:1.26.11-bookworm",
+    "commit": "2b5841d3f6243fc9b24a5f223daeef69761e0317",
+    "commit_epoch": 1702410563,
+    "git_sha": "2b5841d3f624",
+    "go_module_root": "github.com/hashicorp/consul",
+    "go_version_required": "1.20",
+    "multi_module": false,
+    "ref": "v1.16.4",
+    "repo": "https://github.com/hashicorp/consul",
+    "source_date_epoch": 1795161022,
+    "source_date_epoch_basis": "release-cut",
+    "source_date_epoch_provenance": "the time release v1.16.4-CE-ubuntu24.04-r9 was cut (2026-11-20T07:50:22Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 2b5841d3f624, dated 2023-12-12T19:49:23Z (source.commit_epoch)."
+  },
+  "version": "1.16.4"
+}
