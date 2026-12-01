@@ -4,6 +4,8 @@
 
 [![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fconsul-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/consul) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/consul)](https://hub.docker.com/r/readystack/consul) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-B%20%2872%25%29-2ea44f)](https://readystack.dev/products/consul) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
 
+> **Deprecated: no longer supported.** Consul is deprecated and no longer supported by ReadyStack. HashiCorp's last open-source Consul release is v1.16.4 (MPL-2.0); every later version is under the Business Source License, which ReadyStack does not package, so there is no open-source upstream to take fixes from. This release carries ReadyStack's own fixes for CVE-2024-10005 and CVE-2024-10006, which upstream fixed only under that licence; scanners still match them by version. The v1.16.4 release stays available for existing installs, but it receives no further rebuilds or security updates. Last release: `readystack/consul:v1.16.4-CE-ubuntu24.04-r9`.
+
 # Consul: ReadyStack build kit
 
 The offline build kit for the Docker image `readystack/consul:v1.16.4-CE-ubuntu24.04-r9`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
